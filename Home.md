@@ -1,7 +1,7 @@
 Welcome to the instaGalaxy-2 wiki!
 
 # instaGalaxy Design Documents
-[instaGalaxy Live](https://github.com/hchu315/instaGalaxy/wiki)
+[instaGalaxy Live](https://instagalaxy.herokuapp.com/#/)
 * [MVP List](https://github.com/hchu315/instaGalaxy/wiki/MVP-List)
 * [Schema](https://github.com/hchu315/instaGalaxy/wiki/Database-Schema)
 * [Sample State](https://github.com/hchu315/instaGalaxy/wiki/Sample-State)
