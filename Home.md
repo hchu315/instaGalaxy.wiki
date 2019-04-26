@@ -1,4 +1,4 @@
-Welcome to the instaGalaxy-2 wiki!
+Welcome to the instaGalaxy wiki!
 
 # instaGalaxy Design Documents
 [instaGalaxy Live](https://instagalaxy.herokuapp.com/#/)
