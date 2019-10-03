@@ -1,3 +1,4 @@
+```jsx
 class NavBarSearch extends React.Component {
   constructor(props) {
     super(props);
@@ -35,3 +36,4 @@ class NavBarSearch extends React.Component {
         )
       }
 }
+```
